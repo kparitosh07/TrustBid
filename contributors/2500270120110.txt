@@ -1,0 +1,8 @@
+Name - Paritosh Kushwaha
+College - Ajay Kumar Garg Engineering College Ghaziabad
+Roll No - 2500270120110
+Branch - Computer Science
+Year - 2nd Year
+Github Username - kparitosh07
+
+"I'm a Computer Science student focused on backend development, building practical projects, and exploring system design."
